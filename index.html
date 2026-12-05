@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c72b41"><meta name="description" content="Академия Дедлока — Нубяры вместе нубяры навсегда. Мастерская по ТАУ: 21 тема, подробная теория, 105 заданий и чертёжный стол.">
+  <title>Академия Дедлока — мастерская ТАУ</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/katex/katex.min.js"></script><script defer src="course.js"></script><script defer src="tasks.js"></script><script defer src="core.js"></script><script defer src="board.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <div class="mobile-shade" id="mobileShade"></div>
+  <aside class="sidebar" id="sidebar">
+    <a class="university" href="https://www.nstu.ru/" target="_blank" rel="noopener"><img src="assets/nstu-logo.png" alt="НГТУ НЭТИ" width="135" height="55"></a>
+    <a href="#home" class="brand"><span class="brand-mark" aria-hidden="true">∿</span><span class="brand-name">Академия Дедлока<span class="brand-sub">МАСТЕРСКАЯ ТАУ</span></span></a>
+    <nav class="main-nav" aria-label="Разделы">
+      <a href="#home" data-nav="home"><span data-icon="home"></span>Обзор курса</a>
+      <a href="#practice" data-nav="practice"><span data-icon="flask"></span>Практикум<span class="small-count">105</span></a>
+      <a href="#board" data-nav="board"><span data-icon="pen"></span>Чертёжный стол</a>
+    </nav>
+    <div class="nav-title">ВОПРОСЫ К КОЛЛОКВИУМУ</div><nav id="chapterNav" class="chapter-nav" aria-label="21 тема курса"></nav>
+    <div class="sidebar-foot"><div><span class="tiny-label">ВАШ ПРОГРЕСС</span><strong id="sidebarProgress">0 / 105</strong></div><div class="progress-track"><i id="sidebarBar"></i></div><a href="#about">О проекте и источниках</a><span>Учебный проект · НГТУ НЭТИ</span></div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar"><button class="icon-btn mobile-menu" id="menuToggle" aria-label="Открыть меню"><span data-icon="menu"></span></button><div class="breadcrumb" id="breadcrumb">Линейные системы <span>/</span> Коллоквиум № 2</div><button id="searchOpen" class="search-trigger"><span data-icon="search"></span><span>Найти тему или формулу</span><kbd>/</kbd></button><button class="icon-btn" id="helpOpen" title="Горячие клавиши" aria-label="Горячие клавиши"><span data-icon="keyboard"></span></button></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer"><span>Нубяры вместе нубяры навсегда</span><span>По курсу А. С. Вострикова · <a href="#publish">Как опубликовать на GitHub</a></span></footer>
+  </div>
+  <button class="floating-board" id="floatingBoard"><span data-icon="pen"></span>Черновик<kbd>B</kbd></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="searchDialog" class="search-dialog"><div class="search-input-wrap"><span data-icon="search"></span><input id="searchInput" type="search" placeholder="Например: астатизм, полюса, Калман…" aria-label="Поиск по курсу"><button class="icon-btn" data-close="searchDialog" aria-label="Закрыть поиск">✕</button></div><div id="searchResults" class="search-results"></div></dialog>
+  <dialog id="helpDialog" class="help-dialog"><button class="dialog-x icon-btn" data-close="helpDialog" aria-label="Закрыть справку">✕</button><span class="eyebrow">НАВИГАЦИЯ И РИСОВАНИЕ</span><h2>Всё под рукой</h2><p>На сайте: <kbd>/</kbd> — поиск. <kbd>B</kbd> — открыть черновик, если курсор не в поле ввода.</p><div id="shortcutList"></div><p class="muted">Клавиши редактора работают только при фокусе в чертёжном столе. В текстовых полях сохраняются обычные сочетания редактирования.</p></dialog>
+  <dialog id="imageDialog" class="image-dialog"><button class="dialog-x icon-btn" data-close="imageDialog" aria-label="Закрыть рисунок">✕</button><img id="expandedImage" alt=""><p id="expandedCaption"></p></dialog>
+  <section id="boardPanel" class="board-panel" aria-label="Чертёжный стол" hidden></section>
+  <noscript><div style="padding:3rem">Для практикума и чертёжного стола включите JavaScript. <a href="assets/tau-guide.pdf">Полный конспект в PDF</a>.</div></noscript>
+</body>
+</html>
